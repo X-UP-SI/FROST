@@ -19,9 +19,9 @@ Benchmarks: ModelNet40, ShapeNet55, CO3D and cross-domain point-cloud protocols 
 ## Citation
 
 ```bibtex
-@article{frost2026,
+@article{thengane2026frost,
   title   = {Exemplar-Free Few-Shot Class-Incremental Learning with Frozen Statistics},
-  author  = {TBD},
+  author  = {Thengane, Vishal and Zhu, Bin and Wang, Xilu and Li, Yunpeng and Phung, Son Lam and Bouzerdoum, Abdesselam and Zhu, Xiatian and He, Shengfeng},
   journal = {arXiv preprint},
   year    = {2026}
 }
