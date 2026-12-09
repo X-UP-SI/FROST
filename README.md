@@ -2,7 +2,7 @@
 
 Official repository for **Exemplar-Free Few-Shot Class-Incremental Learning with Frozen Statistics (FROST)**.
 
-📄 **Paper:** arXiv link coming soon
+📄 **Paper:** [arXiv:2612.13285](https://arxiv.org/abs/2612.13285)
 
 > **Code coming soon.** The code (configs, training scripts and reproduce launchers for every table in the paper) will be released here in the next few days. Watch or star the repository to be notified.
 
@@ -22,7 +22,7 @@ Benchmarks: ModelNet40, ShapeNet55, CO3D and cross-domain point-cloud protocols 
 @article{thengane2026frost,
   title   = {Exemplar-Free Few-Shot Class-Incremental Learning with Frozen Statistics},
   author  = {Thengane, Vishal and Zhu, Bin and Wang, Xilu and Li, Yunpeng and Phung, Son Lam and Bouzerdoum, Abdesselam and Zhu, Xiatian and He, Shengfeng},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.13285},
   year    = {2026}
 }
 ```
